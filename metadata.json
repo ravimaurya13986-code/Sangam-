@@ -1,0 +1,6 @@
+{
+  "name": "Flow Chart",
+  "description": "An installable 3D real-life city multiplayer game where you walk, drive, work jobs, visit cafes, rest at home, and play live online with friends.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
